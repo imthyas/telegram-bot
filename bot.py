@@ -9,7 +9,7 @@ import time
 # =========================
 # 2. CONFIG (SETTINGS)
 # =========================
-TELEGRAM_TOKEN = "bot8537829741:AAFIR8Y4mPMtMadEhFozHz2eXZ4UdLw7VMY".strip()
+TELEGRAM_TOKEN = "bot8537829741:AAEV5ofawBXGjF80U7FCUr_JPGSfg7Us-mE".strip()
 CHAT_ID = "5413610789"
 
 BASE_URL = "https://api.telegram.org/bot" + TELEGRAM_TOKEN
